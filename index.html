@@ -70,10 +70,34 @@
             </p>
         </article>
 
-        <article>
-            <img class="ur"src="images/NYERIGTIGEurmedfarve.png" alt="Ur">
-        </article>
 
+        <div class="ur-vaelger">
+  <img id="ur" src="images/Uretmedrigtigefarver.png" alt="Ur med grøn rem">
+
+  <button class="farveknap grøn"
+          aria-label="Vis uret med grøn rem"
+          onclick="skiftUr('images/Uretmedrigtigefarver.png', 'grøn')">
+  </button>
+
+  <button class="farveknap grå"
+          aria-label="Vis uret med grå rem"
+          onclick="skiftUr('images/Uretfarvegraa.png', 'grå')">
+  </button>
+
+  <button class="farveknap sort"
+          aria-label="Vis uret med sort rem"
+          onclick="skiftUr('images/Uretfarvesort.png', 'sort')">
+  </button>
+
+</div>
+
+<script>
+  function skiftUr(billedsti, farve) {
+    const ur = document.getElementById("ur");
+    ur.src = billedsti;
+    ur.alt = `Ur med ${farve} rem`;
+  }
+</script>
         <article>
             <h3 class="højreprocent">99%</h3>
             <p class="UnderTekst2">

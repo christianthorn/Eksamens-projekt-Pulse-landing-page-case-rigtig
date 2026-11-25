@@ -235,9 +235,9 @@ img{
 }
 
 .ur{
-  width: 900px;
+  width: 950px;
     position: absolute;
-    left: 50%;
+    left:49%;
     bottom: -600px;
     transform: translateX(-50%);
     z-index: 0;
@@ -1022,9 +1022,45 @@ button {
 }
 
 
+/* Nye ændringer til eksamen */
 
-    
 
+.ur-vaelger {
+  width: 950px;
+    position: absolute;
+    left:49%;
+    bottom: -600px;
+    transform: translateX(-50%);
+    z-index: 0;
+    margin-right: 7%;
+}
+
+  
+.farveknap {
+   position: absolute;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  bottom: 117px;
+}
+
+.farveknap.grøn {
+  left: 43.3%;
+  background: #85895b;
+}
+
+.farveknap.grå {
+  left: 49.8%;
+  background: #555;
+}
+
+.farveknap.sort{
+  left: 56.3%;
+  background: #000000;
+}
 
 
 
