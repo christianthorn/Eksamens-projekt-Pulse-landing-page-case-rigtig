@@ -1024,7 +1024,7 @@ button {
 
 /* Nye ændringer til eksamen */
 
-
+/* Ur vælger og farve knapper */
 .ur-vaelger {
   width: 950px;
     position: absolute;
@@ -1062,6 +1062,34 @@ button {
   background: #000000;
 }
 
+/* sprogmenu */
 
+.sprog-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 8px;
+  box-shadow: 0 2px 8px #0003;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.sprog-menu a {
+  display: block;
+  padding: 8px 12px;
+  color: black;
+  text-decoration: none;
+}
+
+.sprog-menu a:hover {
+  background: #eee;
+}
+
+.sprog-menu.vis {
+  display: block;
+}
 
 

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>PULSE Athletics</title>
+
+  <!-- link til stylesheet -->
+  <link rel="stylesheet" href="css/css.css">
+  <script src="js/js.js"></script>
+</head>
+
+<body>
+    <nav>
+        
+        <a href="index.html">
+            <img src="images/plogo.png" alt="PULSE">
+        </a>
+        
+        <a class="navtekst" href="#Funktion">Function</a>
+
+        <a class="navtekst" href="#Restitution">Recovery</a>
+
+        <a class="navtekst" href="#Specifikationer">Specifications</a>
+
+        <a class="navtekst" href="#Pris">Price</a>
+
+
+       <div class="sprog">
+  <a href="#" class="sprog-ikon" onclick="toggleSprog(event)">
+    <img class="navimg" src="images/Globus.png" alt="Choose language">
+  </a>
+
+  <div class="sprog-menu" id="sprogMenu">
+    <a href="index.html">🇩🇰Dansk</a>
+    <a href="Engelsk.html">🇺🇸English</a>
+  </div>
+</div>
+        <a href="profil.html">
+            <img class="navimg" src="images/sortprofil.png" alt="PROFILE">
+        </a>
+
+
+        <a href="ønskeliste.html">
+            <img class="navimg" src="images/sortønskeliste.png" alt="WISH LIST">
+        </a>
+
+        <a href="køb.html">
+            <img class="navimg" src="images/sortkøb.png" alt="BUY">
+        </a>
+        
+
+
+    </nav>
+
+    <header class="a">
+     <section class="hero">
+        <video class="hero-video" autoplay muted>
+            <source src="forsidevideo.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <br>
+            <br>
+            <h1 class="produkttekst"><strong id="AndenPulse">PULSE</strong>Core</h1>
+            <h3 class="mellemtekst">Every Beat Counts</h3>
+            <a href="#" class="button">BUY FOR DKK 1,299</a>
+        </div>
+        </section>
+    </header>
+
+    <section class="urprocent">
+        <article>
+            <h3  class="venstreprocent">99%</h3>
+            <p class="UnderTekst1">
+                PULSE Core tracks your heart rate, recovery and training throughout the day with 99% precision verified by researchers, so you know whether what you do delivers real results.
+            </p>
+        </article>
+        
+
+        <div class="ur-vaelger">
+  <img id="ur" src="images/Uretmedrigtigefarver.png" alt="Watch with green strap">
+
+  <button class="farveknap grøn"
+          aria-label="Show watch with green strap"
+          onclick="skiftUr('images/Uretmedrigtigefarver.png', 'green')">
+  </button>
+
+  <button class="farveknap grå"
+          aria-label="Show watch with grey strap"
+          onclick="skiftUr('images/Uretfarvegraa.png', 'grey')">
+  </button>
+
+  <button class="farveknap sort"
+          aria-label="Show watch with black strap"
+          onclick="skiftUr('images/Uretfarvesort.png', 'black')">
+  </button>
+
+</div>
+
+<script>
+  function skiftUr(billedsti, farve) {
+    const ur = document.getElementById("ur");
+    ur.src = billedsti;
+    ur.alt = `Watch with ${farve} strap`;
+  }
+</script>
+        <article>
+            <h3 class="højreprocent">96%</h3>
+            <p class="UnderTekst2">
+                Our watch is thoughtfully designed. 96% of the plastic is recyclable, so you can keep an eye on your pulse while making a more sustainable choice.
+            </p>
+        </article>
+
+    </section>
+
+
+<br>
+<br>
+<main class="AppOmraade">
+    
+    <img src="images/map.png" alt="TrailMapBackground" class="MapBaggrund">
+
+    <section>
+        <h2 class="underhero1">More than just another step counter</h2>
+        <h2 class="underhero2">Three features built to show whether training works, not just that it happened.</h2>
+    </section>   
+    
+    <div class="funktionerh">
+        <article class="hoverbilleder">
+            <div class="hovertekst">
+                <img src="images/RIGTIGEhoverbillede1.png" alt="billede1" class="image">
+                <div class="overlay">
+                    <div class="lillehovertekst">
+                        <h3 class="puls1">Pulse</h3>
+                        <h2 class="puls2">Train in the right zone</h2>
+                        <h2 class="puls3">Continuous heart-rate tracking during running, strength training and cycling, so you can see immediately if your intensity matches today's goal.</h2>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article class="hoverbilleder">
+            <div class="hovertekst">
+                <img src="images/RIGTIGEhoverbillede2.png" alt="billede1" class="image">
+                <div class="overlay">
+                    <div class="lillehovertekst">
+                        <h3 class="puls1">Automation</h3>
+                        <h2 class="puls2">Tracks itself</h2>
+                        <h2 class="puls3">Strength training, running, cycling and walking are detected automatically.
+                            No start/stop buttons to remember midway through a set.</h2>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article class="hoverbilleder">
+            <div class="hovertekst">
+                <img src="images/RIGTIGEhoverbillede3.png" alt="billede1" class="image">
+                <div class="overlay">
+                    <div class="lillehovertekst">
+                        <h3 class="puls1">Overview</h3>
+                        <h2 class="puls2">One week, one place</h2>
+                        <h2 class="puls3">Calories, distance and training intensity collected in the PULSE App, so you can follow progress week by week, not just workout by workout.</h2>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</main>
+
+<br>
+
+ 
+
+<section class="ikonerunderhover">
+        <article class="ikonerarticle">
+           <img src="images/hvidblue.png" alt="pulsikon">
+                <h3>BLUETOOTH</h3>
+               <h2>Continuous heart-rate tracking,<br> 
+                all day and during training.</h2> 
+        </article>
+
+        <article class="ikonerarticle">
+          <img src="images/hvidbatteri.png" alt="pulsikon">
+                <h3>BATTERY LIFE</h3>
+               <h2>Continuous heart-rate tracking,<br> 
+                all day and during training.</h2>  
+        </article>
+
+        <article class="ikonerarticle">
+            <img src="images/hvidvand.png" alt="pulsikon">
+                <h3>WATERPROOF</h3>
+               <h2>Continuous heart-rate tracking,<br> 
+                all day and during training.</h2> 
+        </article>
+    </section>
+
+
+
+
+
+    <section class="sovn">
+        <article>
+            <h3 class="sovn1">Recovery</h3>
+            <h3 class="sovn2">Progress happens when you rest - not only when you train</h3>
+            <h3 class="sovn3">PULSE Core measures sleep quality and resting heart rate, so you can judge whether your body is ready for the next hard session or whether it is a day for an easy outing. Recovery determines whether today's training makes you stronger - or simply adds more strain.</h3>
+            <ul>
+                <li class="sovn4">Resting heart rate and sleep quality measured every night</li>  
+                <li class="sovn5">Recovery assessment ready when you wake up</li>
+                <li class="sovn6">Warnings before you overload a training week</li>
+            </ul>
+        </article>
+
+        <article>
+            <img class="sovnbillede" src="images/sovn.png" alt="Sleep">
+        </article>
+
+    </section>
+
+
+
+    <h2 class="specifikationer1">Specifications</h2>
+    <h2 class="specifikationer2">Numbers you can actually put to use</h2>
+
+
+    <section class="specifikationer">
+
+        <article>
+            <img class="specifikationerbillede" src="images/specifikationer.png" alt="Specifications">
+        </article>
+        <article class="UnderTekst">
+
+            <article>
+               <img src="images/gronpulsikon.png" alt="pulsikon">
+                <h3 class="s1">Heart rate</h3>
+               <h2 class="s2">Continuous heart-rate tracking,<br> 
+                all day and during training.</h2> 
+            </article>
+
+            <article>
+                <img src="images/grondistanceikon.png" alt="distanceikon">
+                <h3 class="s1">Distance</h3>
+                <h2 class="s2">Automatic tracking<br>  
+                    of steps and distance.</h2>
+            </article>
+
+            <article>
+               <img src="images/gronenergiikon.png" alt="energiikon">
+                <h3 class="s1">Recovery</h3>
+               <h2 class="s2">Daily assessment of whether<br>  
+                your body is ready for the next workout.</h2>
+            </article>
+
+            <article>
+                <img src="images/gronsovnikon.png" alt="sovnikon">
+                <h3 class="s1">Sleep</h3>
+                <h2 class="s2">Measures sleep quality:<br>  
+                    light, REM and deep sleep.</h2>
+            </article>
+
+            <article>
+               <img src="images/gronkalorierikon.png" alt="kalorierikon">
+                <h3 class="s1">Calories</h3>
+               <h2 class="s2">Overview of intake and<br>  
+                burn, all in one place.</h2>
+            </article>
+            
+            <article>
+                <img src="images/gronaktivitetikon.png" alt="aktivitetikon">
+                <h3 class="s1">Activity</h3>
+                <h2 class="s2">Automatically detects walking,<br>  
+                    running, cycling and strength training.</h2>
+            </article>
+        </article>
+
+
+    </section>
+
+    <br>
+    <br>
+
+    <h2 class="anmeldelserclass">REVIEWS</h2>
+
+  <!-- anmeleser -->
+    <section class="reviews">
+
+    <article>
+        <img class="flerebilleder" src="images/flerebilledervenstreside.png" alt="flerebilledervenstre">
+    </article>
+
+
+  <!-- Jonas -->
+  <article class="review-card">
+    <div class="stars">★★★★★</div>
+
+    <p class="review-text">
+      "I have tested three different wristbands,<br>
+      and PULSE Core is the first where the heart-rate readings<br>
+      actually match my chest strap during<br>
+      strength training."
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Jonas, 26<br>
+        <span>strength training</span>
+      </div>
+
+      <img src="images/nyjens.png" alt="Jonas">
+    </div>
+  </article>
+
+
+  <!-- Frederik -->
+  <article class="review-card">
+    <div class="stars">★★★★★</div>
+
+    <p class="review-text">
+      "Ten days of battery life sounds like marketing,<br>
+      but I actually only charge it once a week.<br>
+      That is what makes me wear it<br>
+      every day."
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Frederik, 29<br>
+        <span>runner</span>
+      </div>
+
+      <img src="images/nyfrederik.png" alt="Frederik">
+    </div>
+  </article>
+
+
+  <!-- Stine -->
+  <article class="review-card">
+    <div class="stars">★★★★☆</div>
+
+    <p class="review-text">
+      "It does not look like a 'fitness watch.'<br>
+      I wear it to lectures<br>
+      without thinking twice. The app shows<br>
+      exactly what I need,
+      without 40 menus."
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Stine, 24<br>
+        <span>Swimmer</span>
+      </div>
+
+      <img src="images/nystine.png" alt="Stine">
+    </div>
+  </article>
+    
+  <article>
+    <img class="flerebilleder" src="images/flerebillederhojreside.png" alt="flerebillederhojre">
+  </article>
+  
+  
+
+
+    </section>
+
+<br>
+<br>
+
+  <!-------- community --------->
+
+    <section class="PC">
+       <article>
+            <h3 class="chovedtekst">PULSE Community</h3>
+            <h3 class="faellesskab">- Experience the community</h3>
+            <h3 class="hovedtekst">Train together. Compete together. Get better together.</h3>
+            <h3 class="hovedtekst">Follow your friends and others in the PULSE Community.
+                <h3 class="hovedtekst">Share your results, compare your progress, and find the motivation to take the next step.</h3>
+           <br>
+           <br>
+            <button class="buttonc"><a class="knaptekstc" href="#community">READ MORE</a></button>
+        </article>
+        
+        <article>
+            <img class="cbillededel1" src="images/communitydel1.png" alt="communitydel1">
+        </article>
+
+    </section>
+    
+
+    <br>
+    <br>
+
+    <h2 class="pcdel2tekst"><strong class="strongpc">PULSE Community</strong> - Features</h2>
+   
+    <br>
+    <br>
+
+    <section class="pcdel2">
+        
+
+        <article class="navigationroutes">
+            <img src="images/navigation.png" alt="Navigation">
+            <h3>Navigation</h3>
+        </article>
+
+        <article class="community2">
+            <img src="images/community.png" alt="Community2">
+            <h3>Our community</h3>
+        </article>
+
+        <article class="analysisanddata">
+            <img src="images/aogd.png" alt="Analysis and data">
+            <h3>Analysis and data</h3>
+        </article>
+    </section>
+
+
+
+  <!-------------------- 
+      App sektion 
+  --------------------->
+  
+    <section class="AppOmraade">
+    
+
+    <img src="images/map.png" alt="TrailMapBackground" class="MapBaggrund">
+    
+    <!-- Overskrift --> 
+    <h2 class="AppTekst">
+        86% of PULSE members experience <br> improved health
+    </h2>
+    
+
+    <!-- De tre udklip fra appen --> 
+    <div class="AppSektion"> 
+
+        <img src="images/mobiler.png" alt="Three screenshots from the app" class="TreMobiler">
+
+        <!-- Tekstboks --> 
+        <section class="TekstboksTilAppen">
+            <h3>
+                Track more than 50 health metrics and get personalized insight into your sleep, activity, stress and much more in the PULSE Core app.
+            </h3>
+
+            <h4>
+                Available for iOS and Android.
+            </h4>
+        
+            <button class="button">Download App</button>
+        </section>
+
+    </div>
+</section>
+
+    
+  <!-------- Køb --------->
+ <section class="KøbHer">
+
+    <h2 class="KøbOverskrift">A premium wristband - without the premium price </h2>
+    <p class="beskrivelsen">Precise heart-rate tracking, sleep and recovery data, and automatic activity detection, all in one wristband you can wear all day.</p>
+    <br>
+    <br>
+    <section class="PrisBox">
+         <article>
+            <strong>1,299 DKK</strong> 
+         </article>
+
+         <article>
+             <p>Free shipping · 2-year warranty</p>
+         </article>
+
+         <article>
+             <button>BUY NOW</button>
+         </article>
+         
+
+    </section> 
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+<footer class="footer">
+
+    <section class="footer-top">
+
+        <article class="footer-brand">
+            <h2>PULSE</h2>
+            <p>Every Beat Counts</p>
+        </article>
+
+
+        <nav class="footer-links">
+            <article>
+                <h3>PRODUCT</h3>
+                <a href="#Funktion">Function</a>
+                <a href="#Restitution">Recovery</a>
+                <a href="#Specifikationer">Specifications</a>
+                <a href="#Pris">Price</a>
+            </article>
+
+            <article>
+                <h3>COMMUNITY</h3>
+                <a href="#community">About PULSE</a>
+                <a href="#community">Community</a>
+                <a href="#">Follow us</a>
+            </article>
+
+            <article>
+                <h3>SUPPORT</h3>
+                <a href="#">Contact</a>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping</a>
+            </article>
+
+            <article>
+                <h3>LEGAL</h3>
+                <a href="#">Privacy</a>
+                <a href="#">Terms and conditions</a>
+            </article>
+        </nav>
+
+    </section>
+
+
+    <section class="footer-bottom">
+
+        <p>PULSE CORE</p>
+
+        <nav class="socials">
+            <a href="#">INSTAGRAM</a>
+            <a href="#">TIKTOK</a>
+        </nav>
+
+        <p>© 2026 PULSE Athletics</p>
+
+    </section>
+    
+</footer>
+        
+
+
+
+
+
+</body>
+</html>
