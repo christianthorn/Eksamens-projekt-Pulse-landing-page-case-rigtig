@@ -1093,3 +1093,31 @@ button {
 }
 
 
+.hero-content .button {
+  color: #142315;
+}
+
+.hero-content .button {
+ text-decoration: none;
+  font-family: Albert Sans;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+.koeb {
+  color: #142315;
+   text-decoration: none;
+  font-family: Albert Sans;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.button {
+  color: #142315;
+   text-decoration: none;
+  font-family: Albert Sans;
+  font-size: 20px;
+  font-weight: bold;
+}
+
