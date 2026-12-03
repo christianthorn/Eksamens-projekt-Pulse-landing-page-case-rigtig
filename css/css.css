@@ -430,6 +430,8 @@ p{
 }
 
 .sovn3{
+  position: relative;
+  left: 25px;
   font-size:20px;
   color:var(--kontrast4);
   font-family: Albert Sans;
