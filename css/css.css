@@ -57,6 +57,7 @@ nav a img {
 
 body{
   background-color: var(--baggrund);
+  
 }
 
 .button1{
@@ -1123,3 +1124,7 @@ button {
   font-weight: bold;
 }
 
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
