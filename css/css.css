@@ -1183,3 +1183,13 @@ html, body {
   box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
   transform: translateY(-4px);
 }
+
+/* Læs mere knap */
+.buttonc{
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.buttonc:hover {
+  box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
+  transform: translateY(-4px);
+}
