@@ -470,7 +470,7 @@ p{
 .UnderTekst{
   display: flex;
   text-align: center;
-  margin-left:7px; /*dette er hvor langt fra tingene er fra venstre side - fordi det er lavt, er det fordi det er forholdsvis tæt på*/
+  margin-left:30px; /*dette er hvor langt fra tingene er fra venstre side - fordi det er lavt, er det fordi det er forholdsvis tæt på*/
   gap:20px;
 }
 
@@ -1124,7 +1124,62 @@ button {
   font-weight: bold;
 }
 
+/* Fiks så man ikke glider rundt på hjemmesiden, men at størrelsen er tilpasset den skærm man bruger */
 html, body {
   max-width: 100%;
   overflow-x: hidden;
+}
+
+
+
+/* Her giver jeg nogle forskellige bokse med information noget liv, så der sker noget når man hover over dem. */
+
+/* Funktioner */
+.ikonerarticle {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.ikonerarticle:hover {
+  box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
+  transform: translateY(-4px);
+}
+
+/* Specifikationer */
+.UnderTekst article {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.UnderTekst article:hover {
+  box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
+  transform: translateY(-4px);
+}
+
+/* Anmeldelserne */
+
+.review-card {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.review-card:hover {
+  box-shadow: 0 0 0 2px #a09f9f, 0 0 18px #a09f9f;;
+  transform: translateY(-4px);
+}
+
+/* Købsknapper */
+.button {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.button:hover {
+  box-shadow: 0 0 0 2px #629564, 0 0 18px #629564;
+  transform: translateY(-4px);
+}
+
+.koeb {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.koeb:hover {
+  box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
+  transform: translateY(-4px);
 }
