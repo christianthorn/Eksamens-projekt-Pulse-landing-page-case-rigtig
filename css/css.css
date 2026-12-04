@@ -1193,3 +1193,12 @@ html, body {
   box-shadow: 0 0 0 2px #6ccc6f, 0 0 18px rgba(108, 204, 111, 0.45);
   transform: translateY(-4px);
 }
+
+/* Information om uret i hero sektionen */
+
+.informationomuret{
+  color: white;
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
