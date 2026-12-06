@@ -1202,3 +1202,30 @@ html, body {
   max-width: 500px;
   margin: 0 auto 30px;
 }
+
+.farveknap.grøn{
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.farveknap.grøn:hover {
+  box-shadow: 0 0 0 2px #85895b, 0 0 18px #85895b;
+  transform: translateY(-4px);
+}
+
+.farveknap.grå{
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.farveknap.grå:hover {
+  box-shadow: 0 0 0 2px  #555, 0 0 18px  #555;
+  transform: translateY(-4px);
+}
+
+.farveknap.sort{
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.farveknap.sort:hover {
+  box-shadow: 0 0 0 2px  #000000, 0 0 18px  #000000;
+  transform: translateY(-4px);
+}
