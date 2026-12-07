@@ -186,17 +186,19 @@ img{
 }
 
 .UnderTekst1{
-  color: var(--tekst);
-  margin-left:5px;
+  color: white;
+  margin-left:-20px;
   margin-right:300px;
   text-align: center;
+  max-width: 500px;
 }
 
 .UnderTekst2{
-  color: var(--tekst);
+  color: white;
   margin-right: 5px;
   margin-left:300px;
   text-align:center;
+   max-width: 500px;
 }
 
 
@@ -251,7 +253,7 @@ img{
   font-weight: 100;
   color:var(--kontrast4);
   font-family: Albert Sans;
-  margin-left: 10%;
+  margin-left: 20%;
   
 }
 
