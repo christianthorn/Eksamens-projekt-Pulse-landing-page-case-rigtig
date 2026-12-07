@@ -1229,3 +1229,51 @@ html, body {
   box-shadow: 0 0 0 2px  #000000, 0 0 18px  #000000;
   transform: translateY(-4px);
 }
+
+
+/* Anmeldelser */
+
+.review-saet {
+  display: none;
+  flex: 1;
+  gap: 10px;
+}
+
+.review-saet.aktivt {
+  display: flex;
+}
+
+.review-saet .review-card {
+  flex: 1;
+  min-width: 0;
+}
+
+.review-pil {
+  flex: 0 0 45px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.review-pil img {
+  display: block;
+  width: 100%;
+}
+
+.review-saet.aktivt {
+  display: flex;
+  animation: anmeldelseSwipe 0.3s ease-out;
+}
+
+@keyframes anmeldelseSwipe {
+  from {
+    opacity: 0.0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

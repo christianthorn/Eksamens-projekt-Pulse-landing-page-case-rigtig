@@ -16,4 +16,17 @@
     document.getElementById("sprogMenu").classList.toggle("vis");
   }
 
+// Knapper til at skifte anmeldelser //
 
+let aktivtReviewSaet = 0;
+
+function skiftReview(retning) {
+  const saet = document.querySelectorAll(".review-saet");
+
+  saet[aktivtReviewSaet].classList.remove("aktivt");
+
+  aktivtReviewSaet =
+    (aktivtReviewSaet + retning + saet.length) % saet.length;
+
+  saet[aktivtReviewSaet].classList.add("aktivt");
+}
