@@ -368,7 +368,7 @@ p{
   align-items: center;
   text-align: center;
   border-radius:60px;
-  margin-left:130px;
+  margin-left:221px;
   margin-top:30px; /*dette er afstanden fra selve hvert enkelt boks til containerens omkreds*/
   margin-bottom: 30px;
 }
@@ -470,7 +470,7 @@ p{
 .UnderTekst{
   display: flex;
   text-align: center;
-  margin-left:30px; /*dette er hvor langt fra tingene er fra venstre side - fordi det er lavt, er det fordi det er forholdsvis tæt på*/
+  margin-left:200px; /*dette er hvor langt fra tingene er fra venstre side - fordi det er lavt, er det fordi det er forholdsvis tæt på*/
   gap:20px;
 }
 
@@ -541,6 +541,7 @@ body {
     background:#3b3b3b;
     width: 100%;
     border-radius: 20px;
+    margin-left: -15px;
 }
 
 .review-card {
@@ -638,6 +639,7 @@ body {
 .chovedtekst{
   color:var(--kontrast1);
   font-size: 50px;
+  margin-top: -50px; 
 }
 
 .faellesskab{
@@ -657,7 +659,7 @@ body {
   width:120%;
 }
 
-.buttonc{
+.buttonc{ 
   border: 2px solid var(--kontrast1);
   background-color:var(--baggrund);
 }
@@ -679,7 +681,7 @@ body {
   color: var(--kontrast4); 
   font-size: 30px; 
   position: absolute;
-  left: 50px;
+  left: 230px;
   top: auto;
   margin-top: -10px;
   font-weight: 200;
@@ -717,7 +719,7 @@ height: 330px;
 object-fit: cover; /* beskærer billedet pænt */
 border-radius: 52px; 
 display: block;
-margin-left: -150px;
+margin-left: -170px;
 border: 2px solid var(--kontrast1)
 }
 
@@ -725,7 +727,7 @@ border: 2px solid var(--kontrast1)
 font-size: 20px;
 text-align: center;
 color: var(--kontrast4);
-margin-left: -160px;
+margin-left: -180px;
 }
 
 
@@ -735,7 +737,8 @@ height: 330px;
 object-fit: cover; /* beskærer billedet pænt */
 border-radius: 52px;
 display: block;
-border: 2px solid var(--kontrast1)
+border: 2px solid var(--kontrast1);
+margin-left: 10px;
 }
 
 .analysisanddata h3 {
@@ -1053,16 +1056,19 @@ button {
 .farveknap.grøn {
   left: 43.3%;
   background: #85895b;
+  border: 2px solid #4b4747;
 }
 
 .farveknap.grå {
   left: 49.8%;
   background: #555;
+  border: 2px solid #4b4747;
 }
 
 .farveknap.sort{
   left: 56.3%;
   background: #000000;
+  border: 2px solid #4b4747;
 }
 
 /* sprogmenu */
@@ -1266,6 +1272,8 @@ html, body {
   animation: anmeldelseSwipe 0.3s ease-out;
 }
 
+
+/* Anmeldelse swipe animation */
 @keyframes anmeldelseSwipe {
   from {
     opacity: 0.0;

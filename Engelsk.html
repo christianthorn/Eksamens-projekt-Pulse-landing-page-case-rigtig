@@ -103,13 +103,6 @@
 
 </div>
 
-<script>
-  function skiftUr(billedsti, farve) {
-    const ur = document.getElementById("ur");
-    ur.src = billedsti;
-    ur.alt = `Watch with ${farve} strap`;
-  }
-</script>
         <article>
             <h3 class="højreprocent">96%</h3>
             <p class="UnderTekst2">
@@ -227,6 +220,12 @@
     </section>
 </section>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 <secttion id="Specifikationer" class="specifikationer">
     <h2 class="specifikationer1">Specifications</h2>
@@ -292,14 +291,14 @@
 
     <h2 class="anmeldelserclass">REVIEWS</h2>
 
-  <!-- anmeleser -->
+ <!-- anmeldelser -->
     <section class="reviews">
 
-    <article>
+    <button class="review-pil" onclick="skiftReview(-1)" aria-label="Forrige anmeldelser">
         <img class="flerebilleder" src="images/flerebilledervenstreside.png" alt="flerebilledervenstre">
-    </article>
+    </button>
 
-
+<div class="review-saet aktivt">
   <!-- Jonas -->
   <article class="review-card">
     <div class="stars">★★★★★</div>
@@ -314,7 +313,7 @@
     <div class="review-person">
       <div class="person-info">
         Jonas, 26<br>
-        <span>strength training</span>
+        <span>Strength training</span>
       </div>
 
       <img src="images/nyjens.png" alt="Jonas">
@@ -327,16 +326,16 @@
     <div class="stars">★★★★★</div>
 
     <p class="review-text">
-      "Ten days of battery life sounds like marketing,<br>
-      but I actually only charge it once a week.<br>
-      That is what makes me wear it<br>
-      every day."
+      "10 days of battery life sounds like marketing,<br>
+      but I actually only charge it once<br>
+      a week. It is what makes me<br>
+      wear it every day."
     </p>
 
     <div class="review-person">
       <div class="person-info">
         Frederik, 29<br>
-        <span>runner</span>
+        <span>Runner</span>
       </div>
 
       <img src="images/nyfrederik.png" alt="Frederik">
@@ -349,9 +348,9 @@
     <div class="stars">★★★★☆</div>
 
     <p class="review-text">
-      "It does not look like a 'fitness watch.'<br>
+      "It does not look like a 'fitness watch'<br>
       I wear it to lectures<br>
-      without thinking twice. The app shows<br>
+      without thinking about it. The app shows<br>
       exactly what I need,
       without 40 menus."
     </p>
@@ -365,10 +364,77 @@
       <img src="images/nystine.png" alt="Stine">
     </div>
   </article>
-    
-  <article>
-    <img class="flerebilleder" src="images/flerebillederhojreside.png" alt="flerebillederhojre">
+
+</div>  
+
+<div class="review-saet">
+  <!-- Peter -->
+  <article class="review-card">
+    <div class="stars">★★★★☆</div>
+
+    <p class="review-text">
+      "I have been really happy with my Pulse Fitness Watch,<br>
+      since the watch always helps me keep track of my training progress and my everyday life."<br>
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Peter, 32<br>
+        <span>Training</span>
+      </div>
+
+      <img src="images/nyPeter.png" alt="Peter">
+    </div>
   </article>
+
+
+  <!-- Hanne -->
+  <article class="review-card">
+    <div class="stars">★★★★★</div>
+
+    <p class="review-text">
+      "I always love using my Pulse Fitness Watch,<br>
+      when I am out walking, I can always keep track of my heart rate<br>
+      and my distance, which makes it easier for me<br>
+      to stay on top of my progress."
+
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Hanne, 35<br>
+        <span>Walking</span>
+      </div>
+
+      <img src="images/nyhanne.png" alt="Hanne">
+    </div>
+  </article>
+
+
+  <!-- Emilie -->
+  <article class="review-card">
+    <div class="stars">★★★★☆</div>
+
+    <p class="review-text">
+      "I have tried using many fitness watches,<br>
+      but I have to say that the Pulse Fitness Watch is the best I have tried so far."<br>
+    </p>
+
+    <div class="review-person">
+      <div class="person-info">
+        Emilie, 23<br>
+        <span>Runner</span>
+      </div>
+
+      <img src="images/nyemilie.png" alt="Emilie">
+    </div>
+  </article>
+
+</div>  
+    
+  <button class="review-pil" onclick="skiftReview(1)" aria-label="Næste anmeldelser">
+     <img class="flerebilleder" src="images/flerebillederhojreside.png" alt="flerebillederhojre">
+  </button>
   
   
 
